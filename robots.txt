@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magenta-malabi-e2be02.netlify.app/sitemap.xml
